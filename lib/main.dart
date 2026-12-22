@@ -46,8 +46,20 @@ class _MyHomePageState extends State<MyHomePage> {
         child: Column(
           children: [
             Text("This is main Page"),
-            NavButton(label: "Go to Second Page", routeName: '/page2'),
-            NavButton(label: "Go to Third Page", routeName: '/page3'),
+
+            NavButton(label: "Go to Main Page", routeName: '/'),
+
+            NavButton(
+              label: "Go to Second Page",
+              routeName: '/page2',
+              arguments: 'Hello World',
+            ),
+
+            NavButton(
+              label: "Go to Third Page",
+              routeName: '/page3',
+              arguments: {'name': 'Siwakorn', 'age': 22},
+            ),
           ],
         ),
       ),
